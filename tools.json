@@ -33,5 +33,15 @@
   "key": "work_unit",
   "name": "단독/복수 작품 검수도구",
   "file": "work_unit.html"
+ },
+ {
+  "key": "compare",
+  "name": "질문/답변 비교 도구",
+  "file": "multi_template_compare.html"
+ },
+ {
+  "key": "cards",
+  "name": "구성요소 카드 모음",
+  "file": "component_cards.html"
  }
 ]
