@@ -35,6 +35,11 @@
   "file": "work_unit.html"
  },
  {
+  "key": "price_fail",
+  "name": "시세 실패 원인 점검판",
+  "file": "price_fail.html"
+ },
+ {
   "key": "compare",
   "name": "질문/답변 비교 도구",
   "file": "multi_template_compare.html"
