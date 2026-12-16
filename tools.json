@@ -40,6 +40,11 @@
   "file": "price_fail.html"
  },
  {
+  "key": "auction_result",
+  "name": "낙찰 상태 검수도구",
+  "file": "auction_result.html"
+ },
+ {
   "key": "compare",
   "name": "질문/답변 비교 도구",
   "file": "multi_template_compare.html"
